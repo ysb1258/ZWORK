@@ -1,0 +1,301 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Project'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Project'
+annotate view ZC_PROJECTDETAILS with
+{
+ @EndUserText.label: 'Project'
+  @UI.facet: [ {
+    label: 'Project Details', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  },
+  { id: 'Section1', label: 'Header Details', type: #FIELDGROUP_REFERENCE, targetQualifier: 'Group1', position: 10 },
+  
+   {
+  id:'ChangesBasedOnVersions',
+  purpose:#STANDARD,
+  type: #LINEITEM_REFERENCE,
+  label: 'Project Details Based On Version',
+  position: 20,
+  targetElement: '_Versionlogs'
+  } ]
+  
+   @UI: { lineItem: [
+     { type: #FOR_ACTION, position: 10, dataAction: 'FetchData', label: 'Fetch Data' }
+      
+  ],
+       identification: [ { type: #FOR_ACTION, position: 10, dataAction: 'FetchData', label: 'Fetch Data' } 
+
+        ],
+      textArrangement: #TEXT_ONLY }
+  @UI.hidden: true
+  
+//  @EndUserText.label: 'Autoincrementnum'
+//  @UI.identification: [ {
+//    position: 10 , 
+//    label: 'Autoincrementnum'
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 10 , 
+//    label: 'Autoincrementnum'
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 10 
+//  } ]
+  Autoincrementnum;
+  
+  @EndUserText.label: 'Project'
+  @UI.facet: [ {
+    label: 'Item Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 20 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  
+  
+  
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Sno'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Sno'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  sno;
+  
+  
+  
+  
+//  @UI.identification: [ {
+//    position: 20 , 
+//    label: 'Project'
+//  } ]
+ @UI.fieldGroup: [ { qualifier: 'Group1', position: 1} ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Project'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Project;
+  
+  @EndUserText.label: 'Wbs Element'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Wbs Element'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Wbs Element'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Wbselement;
+  
+  @EndUserText.label: 'Srtucture'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Srtucture'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Srtucture'
+  } ]
+//  @UI.selectionField: [ {
+//    position: 40 
+//  } ]
+  Srtucture;
+  
+  @EndUserText.label: 'BOQ Header'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'BOQ Header'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'BOQ Header'
+  } ]
+//  @UI.selectionField: [ {
+//    position: 50 
+//  } ]
+  Boqheader;
+  
+  @EndUserText.label: 'Header Description'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Header Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'Header Description'
+  } ]
+//  @UI.selectionField: [ {
+//    position: 60 
+//  } ]
+  Headerdes;
+  
+  @EndUserText.label: 'Item Description'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Item Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Item Description'
+  } ]
+//  @UI.selectionField: [ {
+//    position: 70 
+//  } ]
+  Itemdes;
+  
+  @EndUserText.label: 'Quantity'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Quantity'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'Quantity'
+  } ]
+//  @UI.selectionField: [ {
+//    position: 80 
+//  } ]
+  Qty;
+  
+  @EndUserText.label: 'UOM'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'UOM'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'UOM'
+  } ]
+//  @UI.selectionField: [ {
+//    position: 90 
+//  } ]
+  UOM;
+  
+  @EndUserText.label: 'Unit Price'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'Unit Price'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'Unit Price'
+  } ]
+//  @UI.selectionField: [ {
+//    position: 100 
+//  } ]
+  Unitprice;
+  
+  @EndUserText.label: 'Amount'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'Amount'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'Amount'
+  } ]
+//  @UI.selectionField: [ {
+//    position: 110 
+//  } ]
+  Amount;
+  
+  @EndUserText.label: 'Remarks'
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'Remarks'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: 'Remarks'
+  } ]
+//  @UI.selectionField: [ {
+//    position: 120 
+//  } ]
+  Remarks;
+  
+  @EndUserText.label: 'Version'
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'Version'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 , 
+    label: 'Version'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Version;
+  
+  @UI.identification: [ {
+    position: 140 
+  } ]
+  @UI.lineItem: [ {
+    position: 140 
+  } ]
+//  @UI.selectionField: [ {
+//    position: 140 
+//  } ]
+  CreatedBy;
+  
+  @UI.identification: [ {
+    position: 150 
+  } ]
+  @UI.lineItem: [ {
+    position: 150 
+  } ]
+//  @UI.selectionField: [ {
+//    position: 150 
+//  } ]
+  CreatedAt;
+  
+  @UI.identification: [ {
+    position: 160 
+  } ]
+  @UI.lineItem: [ {
+    position: 160 
+  } ]
+//  @UI.selectionField: [ {
+//    position: 160 
+//  } ]
+  LastChangedBy;
+  
+  @UI.identification: [ {
+    position: 170 
+  } ]
+  @UI.lineItem: [ {
+    position: 170 
+  } ]
+//  @UI.selectionField: [ {
+//    position: 170 
+//  } ]
+  LastChangedAt;
+  
+  @UI.identification: [ {
+    position: 180 
+  } ]
+  @UI.lineItem: [ {
+    position: 180 
+  } ]
+//  @UI.selectionField: [ {
+//    position: 180 
+//  } ]
+  LocalLastChangedAt;
+ 
+}

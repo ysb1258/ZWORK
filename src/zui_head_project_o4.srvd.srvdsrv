@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_HEAD_PROJECT'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_HEAD_PROJECT'
+  }
+}
+define service ZUI_HEAD_PROJECT_O4 provider contracts odata_v4_ui {
+  expose ZC_HEAD_PROJECT;
+}

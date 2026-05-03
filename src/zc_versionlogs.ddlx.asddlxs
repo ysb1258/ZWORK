@@ -1,0 +1,267 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Project'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Project'
+annotate view ZC_VERSIONLOGS with
+{
+  @EndUserText.label: 'AutoincrementnumChild'
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'AutoincrementnumChild'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'AutoincrementnumChild'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  AutoincrementnumChild;
+  
+  @EndUserText.label: 'Project'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 20 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Project'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Project'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Project;
+  
+  @EndUserText.label: 'WBS Element'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'WBS Element'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'WBS Element'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Wbselement;
+  
+  @EndUserText.label: 'Autoincrementnum'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Autoincrementnum'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Autoincrementnum'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Autoincrementnum;
+  
+  @EndUserText.label: 'Srtucture'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Srtucture'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'Srtucture'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Srtucture;
+  
+  @EndUserText.label: 'BOQ Header'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'BOQ Header'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'BOQ Header'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  Boqheader;
+  
+  @EndUserText.label: 'Header Description'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Header Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Header Description'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Headerdes;
+  
+  @EndUserText.label: 'Item Description'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Item Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'Item Description'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Itemdes;
+  
+  @EndUserText.label: 'Quantity'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Quantity'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Quantity'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Qty;
+  
+  @EndUserText.label: 'UOM'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'UOM'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'UOM'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  UOM;
+  
+  @EndUserText.label: 'Unit Price'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'Unit Price'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'Unit Price'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Unitprice;
+  
+  @EndUserText.label: 'Amount'
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'Amount'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: 'Amount'
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Amount;
+  
+  @EndUserText.label: 'Remarks'
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'Remarks'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 , 
+    label: 'Remarks'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  Remarks;
+  
+  @EndUserText.label: 'Version'
+  @UI.identification: [ {
+    position: 140 , 
+    label: 'Version'
+  } ]
+  @UI.lineItem: [ {
+    position: 140 , 
+    label: 'Version'
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  Version;
+  
+//  @UI.identification: [ {
+//    position: 150 
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 150 
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 150 
+//  } ]
+//  CreatedBy;
+//  
+//  @UI.identification: [ {
+//    position: 160 
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 160 
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 160 
+//  } ]
+//  CreatedAt;
+//  
+//  @UI.identification: [ {
+//    position: 170 
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 170 
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 170 
+//  } ]
+//  LastChangedBy;
+//  
+//  @UI.identification: [ {
+//    position: 180 
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 180 
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 180 
+//  } ]
+//  LastChangedAt;
+//  
+//  @UI.identification: [ {
+//    position: 190 
+//  } ]
+//  @UI.lineItem: [ {
+//    position: 190 
+//  } ]
+//  @UI.selectionField: [ {
+//    position: 190 
+//  } ]
+//  LocalLastChangedAt;
+  
+ 
+}

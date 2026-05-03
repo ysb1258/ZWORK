@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_PROJECTDETAILS'
+@MappingRole: true
+define role ZC_PROJECTDETAILS {
+  grant select on ZC_PROJECTDETAILS
+  where INHERITING CONDITIONS FROM ENTITY ZR_PROJECTDETAILS REPLACING { ROOT WITH _BaseEntity };
+}

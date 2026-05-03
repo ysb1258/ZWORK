@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_PROJECTDETAILS'
+@MappingRole: true
+define role ZR_PROJECTDETAILS {
+  grant select on ZR_PROJECTDETAILS
+  where TRUE;
+}

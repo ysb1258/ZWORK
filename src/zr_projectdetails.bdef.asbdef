@@ -1,0 +1,197 @@
+managed implementation in class ZBP_R_PROJECTDETAILS unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_PROJECTDETAILS alias ZrProjectdetails
+persistent table ZPROJECTDETAILS
+extensible
+draft table ZPRJECTDETAILS_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+
+
+
+
+
+with additional save
+{
+  field ( mandatory : create )
+   Project,
+   Wbselement;
+
+  field ( readonly )
+   Autoincrementnum,
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+   field (readonly:update)
+
+   Srtucture,
+   Boqheader,
+   Headerdes,
+   Itemdes,
+   Amount,
+
+   UOM,
+   Version;
+
+
+  field ( numbering : managed )
+   Autoincrementnum;
+
+  field ( readonly : update )
+   Project,
+   Wbselement;
+
+
+internal action recalcTotPrice;
+
+action FetchData;
+
+
+
+ side effects
+  {
+//
+action FetchData affects entity _Versionlogs, $self;
+field Qty affects  $self;
+field Unitprice affects  $self;
+
+}
+
+
+
+
+
+action ( features : instance ) deductDiscount parameter sysuuid_x16 result [1] $self;
+
+
+ determination track_changes on modify { update; }
+
+// determination determine_field_control on modify { field Qty; update; }
+ determination  calculate_amount on save { field Unitprice, Qty; }
+//If we use modify we can show cal on screen by clicking tab without save but we can not store the values into  Chile.
+// determination  calculate_amount on save { field Unitprice, Qty; }
+
+
+ event Created;
+  event Changed;
+create;
+update ( features : instance ) ;
+delete ( features : instance ) ;
+
+
+
+
+
+
+
+
+draft action ( features : instance ) Edit;
+  draft action Activate optimized;
+  draft action Discard;
+//  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZPROJECTDETAILS corresponding extensible
+  {
+    Autoincrementnum = autoincrementnum;
+    Project = project;
+    Wbselement = wbselement;
+    sno = sno;
+    Srtucture = srtucture;
+    Boqheader = boqheader;
+    Headerdes = headerdes;
+    Itemdes = itemdes;
+    Qty = qty;
+    UOM = uom;
+    Unitprice = unitprice;
+    Amount = amount;
+    Remarks = remarks;
+    Version = version;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    LastChangedBy = last_changed_by;
+    LastChangedAt = last_changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+    association _Versionlogs { create; with draft; }
+
+}
+
+define behavior for ZR_VERSIONLOGS alias ZrVersionlogs
+persistent table ZVERSIONLOGS
+extensible
+draft table ZVERSIONLOGS_D
+lock dependent by _ProjectDetails
+authorization dependent by _ProjectDetails
+etag master LocalLastChangedAt
+
+{
+  field ( mandatory : create )
+   Project,
+   Wbselement;
+
+  field ( readonly )
+   AutoincrementnumChild,
+   Autoincrementnum,
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( numbering : managed )
+   AutoincrementnumChild;
+
+  field ( readonly : update )
+   Project,
+   Wbselement,
+   Srtucture,
+   Boqheader,
+   Headerdes,
+   Itemdes,
+   Amount,
+    UOM,
+    Qty,
+    Remarks,
+    Unitprice,
+   Version;
+
+
+
+  update;
+  delete;
+
+
+
+  mapping for ZVERSIONLOGS corresponding extensible
+  {
+    AutoincrementnumChild = autoincrementnum_child;
+    Project = project;
+    Wbselement = wbselement;
+    Autoincrementnum = autoincrementnum;
+    Srtucture = srtucture;
+    Boqheader = boqheader;
+    Headerdes = headerdes;
+    Itemdes = itemdes;
+    Qty = qty;
+    UOM = uom;
+    Unitprice = unitprice;
+    Amount = amount;
+    Remarks = remarks;
+    Version = version;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    LastChangedBy = last_changed_by;
+    LastChangedAt = last_changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+   association _ProjectDetails { with draft; }
+
+}

@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_VERSIONLOGS'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_VERSIONLOGS'
+  }
+}
+define service ZUI_VERSIONLOGS_O4 provider contracts odata_v4_ui {
+  expose ZC_VERSIONLOGS;
+}
